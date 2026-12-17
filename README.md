@@ -33,7 +33,7 @@ W2 --> A
 W3 --> A
 W4 --> A
 W5 --> A
-A --> VR["Value Realization: $1B+ deployed on schedule, audit-ready, grantees not bottlenecked by process"]:::outcome
+A --> VR["Value Realization: Designed for $1B+ a year, on schedule, audit-ready, grantees not bottlenecked by process"]:::outcome
 classDef problem fill:#fde68a,stroke:#b45309,color:#78350f
 classDef design fill:#bfdbfe,stroke:#1d4ed8,color:#1e3a8a
 classDef outcome fill:#bbf7d0,stroke:#15803d,color:#14532d
@@ -103,7 +103,7 @@ A workflow description says diligence and monitoring happen. It doesn't say how 
 | Execution Plan | The concrete build-out of a Workflow | The build steps under each Workflow's "Execution Plan" line |
 | Field Readiness | The state where people have what they need to run the Workflow | What "Field Readiness looks like" describes under each Workflow |
 | Adoption | Sustained, observed use of the Workflow under normal operating pressure | Program teams route every grant through the system, no exceptions |
-| Value Realization | The measured outcome the Initiative was chartered to produce | $1B+ deployed on schedule, audit-ready, grantees not bottlenecked by process |
+| Value Realization | The measured outcome the Initiative was chartered to produce | Designed for $1B+ a year, on schedule, audit-ready, grantees not bottlenecked by process |
 
 Full definitions live in business-enablement-concept-model (https://github.com/AC-tech-alt/business-enablement-concept-model/tree/main/concepts); this table shows how each concept maps onto this specific scenario.
 
